@@ -1,1 +1,1 @@
-# Insertion-Sort---Part-1-algo
+# Insertion-Sort---Part-1-algo This function performs one step of the insertion sort algorithm by moving the last element (value) into its correct position in a sorted list. It shifts larger elements to the right until the correct spot is found, printing the array after each move.
